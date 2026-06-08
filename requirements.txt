@@ -1,0 +1,9 @@
+aiogram
+aiohttp
+python-dotenv
+sqlalchemy
+alembic
+werkzeug
+cachetools
+frozenlist
+asyncmy
